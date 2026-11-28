@@ -1,0 +1,161 @@
+id,text,label,category
+job-001,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-002,"Need help with computer vision defect detection. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-003,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-004,"Need help with model serving on SageMaker. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-005,"Need help with Airflow migration. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-006,"Need help with MLOps pipeline on Kubernetes. Fixed budget $40. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-007,"Need help with computer vision defect detection. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-008,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-009,"Need help with LLM evaluation harness. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-010,"Need help with MLOps pipeline on Kubernetes. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-011,"Need help with model serving on SageMaker. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-012,"Need help with logo design. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-013,"Need help with model serving on SageMaker. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-014,"Need help with RAG over internal docs. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-015,"Need help with model serving on SageMaker. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-016,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-017,"Need help with Airflow migration. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-018,"Need help with LLM evaluation harness. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-019,"Need help with LLM evaluation harness. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-020,"Need help with computer vision defect detection. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-021,"Need help with computer vision defect detection. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-022,"Need help with computer vision defect detection. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-023,"Need help with Shopify theme tweaks. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-024,"Need help with TikTok video editing. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-025,"Need help with LLM evaluation harness. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-026,"Need help with MLOps pipeline on Kubernetes. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-027,"Need help with model serving on SageMaker. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-028,"Need help with LLM evaluation harness. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-029,"Need help with computer vision defect detection. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-030,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-031,"Need help with WordPress plugin fix. Fixed budget $900. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-032,"Need help with Flutter UI screens. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-033,"Need help with MLOps pipeline on Kubernetes. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-034,"Need help with computer vision defect detection. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-035,"Need help with RAG over internal docs. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-036,"Need help with WordPress plugin fix. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-037,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-038,"Need help with RAG over internal docs. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-039,"Need help with MLOps pipeline on Kubernetes. Fixed budget $80. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-040,"Need help with LLM evaluation harness. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-041,"Need help with RAG over internal docs. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-042,"Need help with model serving on SageMaker. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-043,"Need help with bookkeeping in Xero. Fixed budget $900. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-044,"Need help with logo design. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-045,"Need help with MLOps pipeline on Kubernetes. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-046,"Need help with Airflow migration. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-047,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-048,"Need help with Airflow migration. Fixed budget $60. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-049,"Need help with Airflow migration. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-050,"Need help with RAG over internal docs. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-051,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-052,"Need help with Airflow migration. Fixed budget $60. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-053,"Need help with computer vision defect detection. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-054,"Need help with WordPress plugin fix. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-055,"Need help with RAG over internal docs. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-056,"Need help with model serving on SageMaker. Fixed budget $80. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-057,"Need help with MLOps pipeline on Kubernetes. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-058,"Need help with RAG over internal docs. Fixed budget $60. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-059,"Need help with computer vision defect detection. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-060,"Need help with Airflow migration. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-061,"Need help with computer vision defect detection. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-062,"Need help with MLOps pipeline on Kubernetes. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-063,"Need help with LLM evaluation harness. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-064,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-065,"Need help with MLOps pipeline on Kubernetes. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-066,"Need help with Airflow migration. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-067,"Need help with LLM evaluation harness. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-068,"Need help with MLOps pipeline on Kubernetes. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-069,"Need help with Airflow migration. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-070,"Need help with LLM evaluation harness. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-071,"Need help with WordPress plugin fix. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-072,"Need help with LLM evaluation harness. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-073,"Need help with LLM evaluation harness. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-074,"Need help with computer vision defect detection. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-075,"Need help with Airflow migration. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-076,"Need help with MLOps pipeline on Kubernetes. Fixed budget $40. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-077,"Need help with logo design. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-078,"Need help with LLM evaluation harness. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-079,"Need help with Flutter UI screens. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-080,"Need help with LLM evaluation harness. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-081,"Need help with logo design. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-082,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-083,"Need help with MLOps pipeline on Kubernetes. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-084,"Need help with model serving on SageMaker. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-085,"Need help with LLM evaluation harness. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-086,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-087,"Need help with LLM evaluation harness. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-088,"Need help with computer vision defect detection. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-089,"Need help with WordPress plugin fix. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-090,"Need help with model serving on SageMaker. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-091,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-092,"Need help with MLOps pipeline on Kubernetes. Fixed budget $60. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-093,"Need help with Airflow migration. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-094,"Need help with Airflow migration. Fixed budget $40. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-095,"Need help with model serving on SageMaker. Fixed budget $80. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-096,"Need help with MLOps pipeline on Kubernetes. Fixed budget $60. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-097,"Need help with model serving on SageMaker. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-098,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-099,"Need help with MLOps pipeline on Kubernetes. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-100,"Need help with model serving on SageMaker. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-101,"Need help with model serving on SageMaker. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-102,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-103,"Need help with RAG over internal docs. Fixed budget $60. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-104,"Need help with model serving on SageMaker. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-105,"Need help with Airflow migration. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-106,"Need help with LLM evaluation harness. Fixed budget $40. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-107,"Need help with MLOps pipeline on Kubernetes. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-108,"Need help with logo design. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-109,"Need help with model serving on SageMaker. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-110,"Need help with Airflow migration. Fixed budget $80. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-111,"Need help with WordPress plugin fix. Fixed budget $900. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-112,"Need help with LLM evaluation harness. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-113,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-114,"Need help with computer vision defect detection. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-115,"Need help with LLM evaluation harness. Fixed budget $80. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-116,"Need help with MLOps pipeline on Kubernetes. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-117,"Need help with MLOps pipeline on Kubernetes. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-118,"Need help with LLM evaluation harness. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-119,"Need help with computer vision defect detection. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-120,"Need help with bookkeeping in Xero. Fixed budget $900. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-121,"Need help with LLM evaluation harness. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-122,"Need help with model serving on SageMaker. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-123,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-124,"Need help with LLM evaluation harness. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-125,"Need help with LLM evaluation harness. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-126,"Need help with LLM evaluation harness. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-127,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-128,"Need help with MLOps pipeline on Kubernetes. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-129,"Need help with computer vision defect detection. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-130,"Need help with LLM evaluation harness. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-131,"Need help with Airflow migration. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-132,"Need help with Shopify theme tweaks. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-133,"Need help with logo design. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-134,"Need help with Flutter UI screens. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-135,"Need help with MLOps pipeline on Kubernetes. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-136,"Need help with WordPress plugin fix. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-137,"Need help with WordPress plugin fix. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-138,"Need help with model serving on SageMaker. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-139,"Need help with MLOps pipeline on Kubernetes. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-140,"Need help with MLOps pipeline on Kubernetes. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-141,"Need help with Airflow migration. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-142,"Need help with LLM evaluation harness. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-143,"Need help with LLM evaluation harness. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-144,"Need help with Flutter UI screens. Fixed budget $400. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-145,"Need help with model serving on SageMaker. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-146,"Need help with LLM evaluation harness. Fixed budget $600. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-147,"Need help with MLOps pipeline on Kubernetes. Fixed budget $500. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-148,"Need help with RAG over internal docs. Fixed budget $20. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-149,"Need help with MLOps pipeline on Kubernetes. Fixed budget $1000. Client: payment verified, 4.8 rating, 12 hires. Proposals: 50+.",skip,too_much_competition
+job-150,"Need help with bookkeeping in Xero. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-151,"Need help with Airflow migration. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-152,"Need help with computer vision defect detection. Fixed budget $800. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-153,"Need help with LLM evaluation harness. Fixed budget $1200. Client: payment not verified, 2.1 rating, asks for free sample work. Proposals: 6.",skip,client_red_flags
+job-154,"Need help with MLOps pipeline on Kubernetes. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-155,"Need help with LLM evaluation harness. Fixed budget $700. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-156,"Need help with Flutter UI screens. Fixed budget $1500. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,outside_skills
+job-157,"Need help with LLM evaluation harness. Fixed budget $450. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,niche_match
+job-158,"Need help with MLOps pipeline on Kubernetes. Fixed budget $3000. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",bid,strong_fit
+job-159,"Need help with LLM evaluation harness. Fixed budget $40. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low
+job-160,"Need help with MLOps pipeline on Kubernetes. Fixed budget $80. Client: payment verified, 4.9 rating, 30 hires. Proposals: 8.",skip,budget_too_low

@@ -1,0 +1,6 @@
+{
+  "banned_phrases": ["rockstar", "ninja", "hardworking"],
+  "min_words": 12,
+  "max_words": 220,
+  "price_floor": 300
+}

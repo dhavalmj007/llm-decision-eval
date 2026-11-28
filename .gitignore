@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.llmeval_cache/
+.pytest_cache/
+splits/
+.venv/
+build/
